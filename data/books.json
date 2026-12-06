@@ -1,0 +1,14 @@
+[
+  {"id": 1, "title": "Pride and Prejudice", "author": "Jane Austen", "year": 1813, "genre": "Romance", "checked_out_by": 1, "due_in_days": 5},
+  {"id": 2, "title": "Frankenstein", "author": "Mary Shelley", "year": 1818, "genre": "Horror"},
+  {"id": 3, "title": "Moby-Dick", "author": "Herman Melville", "year": 1851, "genre": "Adventure", "checked_out_by": 1, "due_in_days": -6},
+  {"id": 4, "title": "Alice's Adventures in Wonderland", "author": "Lewis Carroll", "year": 1865, "genre": "Fantasy"},
+  {"id": 5, "title": "The Adventures of Sherlock Holmes", "author": "Arthur Conan Doyle", "year": 1892, "genre": "Mystery"},
+  {"id": 6, "title": "Dracula", "author": "Bram Stoker", "year": 1897, "genre": "Horror", "checked_out_by": 2, "due_in_days": -1},
+  {"id": 7, "title": "The Time Machine", "author": "H. G. Wells", "year": 1895, "genre": "Science Fiction"},
+  {"id": 8, "title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "year": 1925, "genre": "Fiction"},
+  {"id": 9, "title": "Treasure Island", "author": "Robert Louis Stevenson", "year": 1883, "genre": "Adventure", "checked_out_by": 3, "due_in_days": 0},
+  {"id": 10, "title": "Little Women", "author": "Louisa May Alcott", "year": 1868, "genre": "Fiction"},
+  {"id": 11, "title": "The Picture of Dorian Gray", "author": "Oscar Wilde", "year": 1890, "genre": "Gothic"},
+  {"id": 12, "title": "Around the World in Eighty Days", "author": "Jules Verne", "year": 1872, "genre": "Adventure"}
+]

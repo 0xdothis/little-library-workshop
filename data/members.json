@@ -1,0 +1,6 @@
+[
+  {"id": 1, "name": "Alice Johnson", "email": "alice@example.com", "borrowed": [1, 3]},
+  {"id": 2, "name": "Ben Carter", "email": "ben@example.com", "borrowed": [6]},
+  {"id": 3, "name": "Chloe Nguyen", "email": "chloe@example.com", "borrowed": [9]},
+  {"id": 4, "name": "David Okafor", "email": "david@example.com", "borrowed": []}
+]

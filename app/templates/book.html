@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ book.title }}{% endblock %}
+{% block content %}
+<h1>{{ book.title }}</h1>
+<p>{{ book.author }} ({{ book.year }}) &middot; {{ book.genre }}</p>
+{% if book.available %}
+  <p><strong>Available</strong></p>
+{% else %}
+  <p><strong>Checked out</strong> by {{ borrower.name }}, due {{ book.due_date }}</p>
+  <form method="post" action="{{ url_for('web.return_book', book_id=book.id) }}">
+    <button type="submit">Return this book</button>
+  </form>
+{% endif %}
+<h2>Check out</h2>
+<form method="post" action="{{ url_for('web.checkout', book_id=book.id) }}">
+  <select name="member_id">
+    {% for member in members %}<option value="{{ member.id }}">{{ member.name }}</option>{% endfor %}
+  </select>
+  <button type="submit">Check out</button>
+</form>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Members</h1>
+<table>
+  <tr><th>Name</th><th>Email</th><th>Books borrowed</th></tr>
+  {% for member in members %}
+  <tr>
+    <td>{{ member.name }}</td>
+    <td>{{ member.email }}</td>
+    <td>
+      {{ member.borrowed|length }}
+      {% for book_id in member.borrowed %}
+        <br>&bull; {{ books[book_id].title }}
+      {% endfor %}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Books</h1>
+<form method="get">
+  <input type="search" name="q" value="{{ q }}" placeholder="Search title or author">
+  <button type="submit">Search</button>
+</form>
+<p>Showing {{ total }} books</p>
+<table>
+  <tr><th>Title</th><th>Author</th><th>Year</th><th>Status</th></tr>
+  {% for book in books %}
+  <tr>
+    <td><a href="{{ url_for('web.book_page', book_id=book.id) }}">{{ book.title }}</a></td>
+    <td>{{ book.author }}</td>
+    <td>{{ book.year }}</td>
+    <td>{{ "Available" if book.available else "Checked out" }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Available Books</h1>
+{% if report %}
+<table>
+  <tr><th>Title</th><th>Due</th><th>Days overdue</th><th>Late fee</th></tr>
+  {% for row in report %}
+  <tr>
+    <td><a href="{{ url_for('web.book_page', book_id=row.book.id) }}">{{ row.book.title }}</a></td>
+    <td>{{ row.book.due_date }}</td>
+    <td>{{ row.days_overdue }}</td>
+    <td>${{ "%.2f"|format(row.late_fee) }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>Nothing is overdue.</p>
+{% endif %}
+{% endblock %}
